@@ -36,6 +36,7 @@ random state 42.
 | `rev08_extra.py` | ridge against random forest; per-country summaries | Results, S2 Table C |
 | `make_si_tables.py` | S1_Table.xlsx and S2_Table.xlsx from the outputs above | Supporting Information |
 | `fig_diagrams.py`, `fig_data.py`, `fig_results.py` | Figs 1-5, S2 Fig (and conversion of the retained original figures) | Figures |
+| `fig_eps.py` | EPS versions of Figs 1-8 and S1-S6 Figs in `../figures/eps/` (vector for Figs 1-5 and S2 Fig) | Figures for production |
 | `oof_from_original.py` | stored out-of-fold estimates of all models as CSV | input to the next script |
 | `rev_tests_from_oof.py` | tests of every model against ridge, and re-scoring of every model, from stored out-of-fold estimates | Table 4 |
 
